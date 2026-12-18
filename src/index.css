@@ -85,3 +85,25 @@
   background: var(--border-strong);
   border-radius: 9999px;
 }
+
+/* Dark-themed Leaflet controls inside lightbox map popover */
+.film-leaflet-dark .leaflet-control-zoom a {
+  background-color: rgba(20, 20, 18, 0.9);
+  color: #f2efe9;
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+.film-leaflet-dark .leaflet-control-zoom a:hover {
+  background-color: rgba(38, 37, 33, 0.95);
+  color: #ffffff;
+}
+
+.film-leaflet-dark .leaflet-control-attribution {
+  background: rgba(14, 14, 13, 0.72) !important;
+  color: rgba(242, 239, 233, 0.55) !important;
+  font-size: 9px !important;
+}
+
+.film-leaflet-dark .leaflet-control-attribution a {
+  color: rgba(242, 239, 233, 0.7) !important;
+}

@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useRef, useState } from 'react';
 import {
   Camera,
   ChevronLeft,
@@ -6,6 +6,7 @@ import {
   Clock,
   Info,
   Loader2,
+  Map as MapIcon,
   MapPin,
   Maximize2,
   Minimize2,
@@ -21,6 +22,9 @@ import {
   getFullResUrl,
   getThumbUrl,
 } from '../lib/gallery';
+const LocationMapPopover = lazy(() =>
+  import('./LocationMapPopover').then((m) => ({ default: m.LocationMapPopover })),
+);
 
 interface LightboxProps {
   photo: Photo;
@@ -45,9 +49,13 @@ export function Lightbox({
 }: LightboxProps) {
   const [zoomed, setZoomed] = useState(false);
   const [showMeta, setShowMeta] = useState(true);
+  const [showMap, setShowMap] = useState(false);
   const [fullResLoaded, setFullResLoaded] = useState(false);
   const [fullResError, setFullResError] = useState(false);
   const [isDragging, setIsDragging] = useState(false);
+
+  const hasCoords =
+    photo.metadata.latitude != null && photo.metadata.longitude != null;
 
   const scrollContainerRef = useRef<HTMLDivElement | null>(null);
   const fitImgRef = useRef<HTMLImageElement | null>(null);
@@ -130,11 +138,14 @@ export function Lightbox({
       } else if (e.key === 'i' || e.key === 'I') {
         e.preventDefault();
         setShowMeta((s) => !s);
+      } else if ((e.key === 'm' || e.key === 'M') && hasCoords) {
+        e.preventDefault();
+        setShowMap((s) => !s);
       }
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [onClose, onPrev, onNext, toggleZoom]);
+  }, [onClose, onPrev, onNext, toggleZoom, hasCoords]);
 
   const handleFitImageClick = (e: React.MouseEvent<HTMLImageElement>) => {
     const img = fitImgRef.current;
@@ -254,6 +265,23 @@ export function Lightbox({
             {zoomed ? <Minimize2 className="h-3.5 w-3.5" /> : <Maximize2 className="h-3.5 w-3.5" />}
             <span>{zoomed ? 'Fit' : '1:1'}</span>
           </button>
+
+          {/* On-demand Location Map Toggle */}
+          {hasCoords && (
+            <button
+              type="button"
+              onClick={() => setShowMap((s) => !s)}
+              title="Toggle shooting location map (M)"
+              className={`inline-flex h-8 cursor-pointer items-center gap-1.5 rounded-md border px-2.5 text-xs transition-colors ${
+                showMap
+                  ? 'border-amber-400/50 bg-amber-400/15 text-amber-200'
+                  : 'border-white/15 bg-white/5 text-white/75 hover:bg-white/10 hover:text-white'
+              }`}
+            >
+              <MapIcon className="h-3.5 w-3.5" />
+              <span className="hidden sm:inline">Map</span>
+            </button>
+          )}
 
           {/* Toggle EXIF Bar */}
           <button
@@ -382,6 +410,18 @@ export function Lightbox({
             1:1 Native · {photo.width} × {photo.height}px · Drag to pan, click or press Z to fit
           </div>
         )}
+
+        {/* On-demand Location Map Popover (lazy-loaded) */}
+        {showMap && hasCoords && (
+          <Suspense fallback={null}>
+            <LocationMapPopover
+              latitude={photo.metadata.latitude!}
+              longitude={photo.metadata.longitude!}
+              label={location?.label}
+              onClose={() => setShowMap(false)}
+            />
+          </Suspense>
+        )}
       </div>
 
       {/* Bottom Shooting Metadata Bar */}
@@ -427,10 +467,21 @@ export function Lightbox({
               </span>
 
               {location && (
-                <span className="inline-flex items-center gap-1.5 text-white/70">
-                  <MapPin className="h-3 w-3 text-white/45" />
-                  {location.label}
-                </span>
+                <button
+                  type="button"
+                  onClick={() => hasCoords && setShowMap((s) => !s)}
+                  title={hasCoords ? 'Show on map (M)' : undefined}
+                  className={`inline-flex items-center gap-1.5 transition-colors ${
+                    hasCoords
+                      ? 'cursor-pointer text-white/75 hover:text-amber-300'
+                      : 'text-white/70'
+                  }`}
+                >
+                  <MapPin className="h-3 w-3 text-amber-400/80" />
+                  <span className={hasCoords ? 'underline decoration-white/25 underline-offset-3' : ''}>
+                    {location.label}
+                  </span>
+                </button>
               )}
 
               <span className="hidden text-white/40 md:inline">
