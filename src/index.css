@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --bg-canvas: #f6f4ef;
+    --bg-surface: #ffffff;
+    --bg-elevated: #edeae2;
+    --border-subtle: #e2ddd2;
+    --border-strong: #cfc8ba;
+    --text-primary: #181715;
+    --text-secondary: #5f5a51;
+    --text-muted: #8a8378;
+    --frame-mat: #ebe7de;
+  }
+
+  .dark {
+    --bg-canvas: #0e0e0d;
+    --bg-surface: #161614;
+    --bg-elevated: #201f1c;
+    --border-subtle: #262521;
+    --border-strong: #3a3832;
+    --text-primary: #f2efe9;
+    --text-secondary: #a8a296;
+    --text-muted: #6f6a60;
+    --frame-mat: #141412;
+  }
+
+  html {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    transition: background-color 180ms ease, color 180ms ease;
+  }
+}
+
+.font-serif-display {
+  font-family: 'Instrument Serif', Georgia, serif;
+}
+
+.font-mono-tech {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Justified uncropped photo rows */
+.photo-row-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.photo-row-grid::after {
+  content: '';
+  flex-grow: 999999999;
+}
+
+@media (max-width: 640px) {
+  .photo-row-grid {
+    gap: 6px;
+  }
+}
+
+/* Subtle custom scrollbars for 1:1 pan / jump rail */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 9999px;
+}

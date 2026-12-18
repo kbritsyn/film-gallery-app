@@ -1,0 +1,227 @@
+[
+  {
+    "id": "2026-12-01_akihabara-kanda",
+    "dayKey": "2026-12-01",
+    "city": "Tokyo",
+    "area": "Akihabara & Kanda",
+    "label": "Tokyo · Akihabara & Kanda",
+    "centerLat": 35.69882,
+    "centerLon": 139.76705
+  },
+  {
+    "id": "2026-12-02_yanaka-ueno",
+    "dayKey": "2026-12-02",
+    "city": "Tokyo",
+    "area": "Yanaka & Ueno",
+    "label": "Tokyo · Yanaka & Ueno",
+    "centerLat": 35.71674,
+    "centerLon": 139.76902
+  },
+  {
+    "id": "2026-12-02_asakusa",
+    "dayKey": "2026-12-02",
+    "city": "Tokyo",
+    "area": "Asakusa",
+    "label": "Tokyo · Asakusa",
+    "centerLat": 35.70844,
+    "centerLon": 139.79477
+  },
+  {
+    "id": "2026-12-03_tsukiji-hamarikyu",
+    "dayKey": "2026-12-03",
+    "city": "Tokyo",
+    "area": "Tsukiji & Hamarikyu",
+    "label": "Tokyo · Tsukiji & Hamarikyu",
+    "centerLat": 35.6598,
+    "centerLon": 139.76378
+  },
+  {
+    "id": "2026-12-03_kichijoji-inokashira",
+    "dayKey": "2026-12-03",
+    "city": "Tokyo",
+    "area": "Kichijoji & Inokashira",
+    "label": "Tokyo · Kichijoji & Inokashira",
+    "centerLat": 35.70147,
+    "centerLon": 139.57668
+  },
+  {
+    "id": "2026-12-04_otsuki",
+    "dayKey": "2026-12-04",
+    "city": "Yamanashi",
+    "area": "Otsuki",
+    "label": "Yamanashi · Otsuki",
+    "centerLat": 35.61306,
+    "centerLon": 138.94217
+  },
+  {
+    "id": "2026-12-04_fujiyoshida",
+    "dayKey": "2026-12-04",
+    "city": "Yamanashi",
+    "area": "Fujiyoshida",
+    "label": "Yamanashi · Fujiyoshida",
+    "centerLat": 35.49524,
+    "centerLon": 138.80071
+  },
+  {
+    "id": "2026-12-04_lake-kawaguchiko",
+    "dayKey": "2026-12-04",
+    "city": "Yamanashi",
+    "area": "Lake Kawaguchiko",
+    "label": "Yamanashi · Lake Kawaguchiko",
+    "centerLat": 35.5171,
+    "centerLon": 138.76523
+  },
+  {
+    "id": "2026-12-05_lake-kawaguchiko",
+    "dayKey": "2026-12-05",
+    "city": "Yamanashi",
+    "area": "Lake Kawaguchiko",
+    "label": "Yamanashi · Lake Kawaguchiko",
+    "centerLat": 35.51,
+    "centerLon": 138.76478
+  },
+  {
+    "id": "2026-12-05_marunouchi",
+    "dayKey": "2026-12-05",
+    "city": "Tokyo",
+    "area": "Marunouchi",
+    "label": "Tokyo · Marunouchi",
+    "centerLat": 35.67992,
+    "centerLon": 139.76216
+  },
+  {
+    "id": "2026-12-05_shiba-park",
+    "dayKey": "2026-12-05",
+    "city": "Tokyo",
+    "area": "Shiba Park",
+    "label": "Tokyo · Shiba Park",
+    "centerLat": 35.65831,
+    "centerLon": 139.74934
+  },
+  {
+    "id": "2026-12-05_downtown-kiyamachi",
+    "dayKey": "2026-12-05",
+    "city": "Kyoto",
+    "area": "Downtown & Kiyamachi",
+    "label": "Kyoto · Downtown & Kiyamachi",
+    "centerLat": 35.00467,
+    "centerLon": 135.77034
+  },
+  {
+    "id": "2026-12-06_gion-higashiyama",
+    "dayKey": "2026-12-06",
+    "city": "Kyoto",
+    "area": "Gion & Higashiyama",
+    "label": "Kyoto · Gion & Higashiyama",
+    "centerLat": 35.00456,
+    "centerLon": 135.77602
+  },
+  {
+    "id": "2026-12-07_gion-higashiyama",
+    "dayKey": "2026-12-07",
+    "city": "Kyoto",
+    "area": "Gion & Higashiyama",
+    "label": "Kyoto · Gion & Higashiyama",
+    "centerLat": 35.00128,
+    "centerLon": 135.78023
+  },
+  {
+    "id": "2026-12-08_osaka-castle-chuo",
+    "dayKey": "2026-12-08",
+    "city": "Osaka",
+    "area": "Osaka Castle & Chuo",
+    "label": "Osaka · Osaka Castle & Chuo",
+    "centerLat": 34.69023,
+    "centerLon": 135.52001
+  },
+  {
+    "id": "2026-12-09_nakanoshima",
+    "dayKey": "2026-12-09",
+    "city": "Osaka",
+    "area": "Nakanoshima",
+    "label": "Osaka · Nakanoshima",
+    "centerLat": 34.69266,
+    "centerLon": 135.49917
+  },
+  {
+    "id": "2026-12-09_shinsekai-tennoji",
+    "dayKey": "2026-12-09",
+    "city": "Osaka",
+    "area": "Shinsekai & Tennoji",
+    "label": "Osaka · Shinsekai & Tennoji",
+    "centerLat": 34.64997,
+    "centerLon": 135.50984
+  },
+  {
+    "id": "2026-12-09_dotonbori",
+    "dayKey": "2026-12-09",
+    "city": "Osaka",
+    "area": "Dotonbori",
+    "label": "Osaka · Dotonbori",
+    "centerLat": 34.66914,
+    "centerLon": 135.50302
+  },
+  {
+    "id": "2026-12-10_nara-park",
+    "dayKey": "2026-12-10",
+    "city": "Nara",
+    "area": "Nara Park",
+    "label": "Nara · Nara Park",
+    "centerLat": 34.68103,
+    "centerLon": 135.84236
+  },
+  {
+    "id": "2026-12-11_maiko-akashi-kaikyo",
+    "dayKey": "2026-12-11",
+    "city": "Kobe",
+    "area": "Maiko & Akashi Kaikyo",
+    "label": "Kobe · Maiko & Akashi Kaikyo",
+    "centerLat": 34.62885,
+    "centerLon": 135.03839
+  },
+  {
+    "id": "2026-12-11_harborland",
+    "dayKey": "2026-12-11",
+    "city": "Kobe",
+    "area": "Harborland",
+    "label": "Kobe · Harborland",
+    "centerLat": 34.68215,
+    "centerLon": 135.18633
+  },
+  {
+    "id": "2026-12-12_yui-coast",
+    "dayKey": "2026-12-12",
+    "city": "Shizuoka",
+    "area": "Yui Coast",
+    "label": "Shizuoka · Yui Coast",
+    "centerLat": 35.07294,
+    "centerLon": 138.54224
+  },
+  {
+    "id": "2026-12-12_central-shizuoka",
+    "dayKey": "2026-12-12",
+    "city": "Shizuoka",
+    "area": "Central Shizuoka",
+    "label": "Shizuoka · Central Shizuoka",
+    "centerLat": 34.9769,
+    "centerLon": 138.38383
+  },
+  {
+    "id": "2026-12-13_hamamatsucho",
+    "dayKey": "2026-12-13",
+    "city": "Tokyo",
+    "area": "Hamamatsucho",
+    "label": "Tokyo · Hamamatsucho",
+    "centerLat": 35.6564,
+    "centerLon": 139.75788
+  },
+  {
+    "id": "2026-12-14_nihonbashi",
+    "dayKey": "2026-12-14",
+    "city": "Tokyo",
+    "area": "Nihonbashi",
+    "label": "Tokyo · Nihonbashi",
+    "centerLat": 35.68496,
+    "centerLon": 139.77457
+  }
+]
