@@ -30,9 +30,15 @@ Reads embedded EXIF directly from `../Film photos/<roll folder>/*.JPG`, parses r
 
 The Git repository and Netlify build only contain the lightweight web app, JSON manifests, and WebP thumbnails (~21 MB). To serve the ~1.1 GB of untouched full-res originals in production without recompression or egress costs:
 
-1. Upload the roll folders (`09 Kodak UltraMax 400/`, …, `15 Fujifilm 400/`) to a public **Cloudflare R2** bucket (10 GB free storage, \$0 egress).
-2. In Netlify Site Settings → Environment Variables, set:
+1. In Cloudflare R2, create a bucket (e.g. `japan-film-photos`), enable **Public Development URL** (or attach a custom domain), and create an R2 API Token with **Object Read & Write** permission for that bucket.
+2. Copy `.env.example` to `.env.local` and fill in `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, and `R2_BUCKET_NAME`.
+3. Upload the untouched originals (idempotent — skips files already uploaded):
+   ```bash
+   pnpm run upload:r2
    ```
-   VITE_FULLRES_BASE_URL=https://<your-r2-public-domain>
+4. Push `film-gallery-app` to GitHub and connect the repo in Netlify (`netlify.toml` is preconfigured).
+5. In Netlify **Site configuration → Environment variables**, set:
    ```
-3. Deploy `film-gallery-app` to Netlify (`netlify.toml` is preconfigured).
+   VITE_FULLRES_BASE_URL=https://<your-r2-public-url>
+   ```
+6. Trigger a deploy.
