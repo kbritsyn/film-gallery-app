@@ -6,7 +6,8 @@ import type { GalleryManifest } from '../src/types/gallery.ts';
 const ROOT_DIR = path.resolve(import.meta.dirname, '..');
 const FILM_PHOTOS_DIR = path.resolve(ROOT_DIR, '../Film photos');
 const MANIFEST_PATH = path.resolve(ROOT_DIR, 'src/data/gallery.json');
-const CONCURRENCY = 6;
+const DEFAULT_CONCURRENCY = 2;
+const MAX_RETRIES = 4;
 
 async function loadEnvFile(filePath: string) {
   try {
@@ -57,8 +58,16 @@ async function objectAlreadyMatches(
   }
 }
 
+async function sleep(ms: number) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
 async function main() {
   const dryRun = process.argv.includes('--dry-run');
+  const concArg = process.argv.find((a) => a.startsWith('--concurrency='));
+  const concurrency = concArg
+    ? Math.max(1, Number.parseInt(concArg.split('=')[1], 10) || DEFAULT_CONCURRENCY)
+    : DEFAULT_CONCURRENCY;
 
   await loadEnvFile(path.resolve(ROOT_DIR, '.env.local'));
   await loadEnvFile(path.resolve(ROOT_DIR, '.env'));
@@ -90,6 +99,7 @@ async function main() {
     region: 'auto',
     endpoint: `https://${accountId}.r2.cloudflarestorage.com`,
     credentials: { accessKeyId, secretAccessKey },
+    maxAttempts: 3,
   });
 
   let nextIdx = 0;
@@ -117,15 +127,36 @@ async function main() {
         }
 
         const body = await fs.readFile(absPath);
-        await client.send(
-          new PutObjectCommand({
-            Bucket: bucket,
-            Key: key,
-            Body: body,
-            ContentType: 'image/jpeg',
-            CacheControl: 'public, max-age=31536000, immutable',
-          }),
-        );
+        let lastErr: unknown = null;
+        for (let attempt = 1; attempt <= MAX_RETRIES; attempt++) {
+          try {
+            await client.send(
+              new PutObjectCommand({
+                Bucket: bucket,
+                Key: key,
+                Body: body,
+                ContentType: 'image/jpeg',
+                CacheControl: 'public, max-age=31536000, immutable',
+              }),
+            );
+            lastErr = null;
+            break;
+          } catch (err) {
+            lastErr = err;
+            if (attempt < MAX_RETRIES) {
+              const delayMs = attempt * 2000;
+              console.warn(
+                `${label} Retry ${attempt}/${MAX_RETRIES - 1} for ${key} in ${delayMs / 1000}s...`,
+              );
+              await sleep(delayMs);
+            }
+          }
+        }
+
+        if (lastErr) {
+          throw lastErr;
+        }
+
         uploaded++;
         console.log(
           `${label} Uploaded: ${key} (${(stat.size / 1024 / 1024).toFixed(2)} MB)`,
@@ -137,8 +168,8 @@ async function main() {
     }
   }
 
-  console.log(`\nUploading to R2 bucket "${bucket}" (concurrency=${CONCURRENCY})...\n`);
-  await Promise.all(Array.from({ length: CONCURRENCY }, () => worker()));
+  console.log(`\nUploading to R2 bucket "${bucket}" (concurrency=${concurrency})...\n`);
+  await Promise.all(Array.from({ length: concurrency }, () => worker()));
 
   console.log(
     `\nDone! Uploaded: ${uploaded}, Skipped: ${skipped}, Failed: ${failed}.`,
