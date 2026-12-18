@@ -86,7 +86,11 @@
   border-radius: 9999px;
 }
 
-/* Dark-themed Leaflet controls inside lightbox map popover */
+/* Dark-themed Leaflet tiles & controls inside lightbox map popover */
+.film-leaflet-dark .leaflet-tile-pane {
+  filter: invert(100%) hue-rotate(180deg) brightness(92%) contrast(88%) saturate(80%);
+}
+
 .film-leaflet-dark .leaflet-control-zoom a {
   background-color: rgba(20, 20, 18, 0.9);
   color: #f2efe9;
