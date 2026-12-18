@@ -113,19 +113,39 @@ export function getFilmAccentClasses(accent: FilmStockInfo['accent']): {
   }
 }
 
+export interface DuplicatesConfig {
+  rolls: Record<string, number[]>;
+}
+
+export function buildDuplicateIdSet(config: DuplicatesConfig): Set<string> {
+  const ids = new Set<string>();
+  for (const [rollStr, frames] of Object.entries(config.rolls)) {
+    const rollPad = String(Number.parseInt(rollStr, 10)).padStart(2, '0');
+    for (const frameNum of frames) {
+      const framePad = String(frameNum).padStart(2, '0');
+      ids.add(`${rollPad}-${framePad}`);
+    }
+  }
+  return ids;
+}
+
 export interface DayGroup {
   dayKey: string;
   dayIndex: number; // Day 1, Day 2, ...
   photoCount: number;
+  hiddenCount: number;
   locations: {
     location: LocationEntry;
     photos: Photo[];
+    hiddenCount: number;
   }[];
 }
 
 export function buildChronologicalGroups(
   manifest: GalleryManifest,
   locations: LocationEntry[],
+  duplicateIds: Set<string>,
+  showDuplicates: boolean,
 ): { days: DayGroup[]; orderedPhotos: Photo[] } {
   const locMap = new Map(locations.map((l) => [l.id, l]));
   const sorted = [...manifest.photos].sort((a, b) => {
@@ -157,8 +177,17 @@ export function buildChronologicalGroups(
   )) {
     const dayLocations: DayGroup['locations'] = [];
     let photoCount = 0;
+    let dayHiddenCount = 0;
 
-    for (const [locId, locPhotos] of locGroups.entries()) {
+    for (const [locId, allLocPhotos] of locGroups.entries()) {
+      const visiblePhotos = showDuplicates
+        ? allLocPhotos
+        : allLocPhotos.filter((p) => !duplicateIds.has(p.id));
+      const locHiddenCount = allLocPhotos.length - visiblePhotos.length;
+      dayHiddenCount += locHiddenCount;
+
+      if (visiblePhotos.length === 0) continue;
+
       const location = locMap.get(locId) ?? {
         id: locId,
         dayKey,
@@ -168,17 +197,26 @@ export function buildChronologicalGroups(
         centerLat: 0,
         centerLon: 0,
       };
-      dayLocations.push({ location, photos: locPhotos });
-      photoCount += locPhotos.length;
-      orderedPhotos.push(...locPhotos);
+      dayLocations.push({
+        location,
+        photos: visiblePhotos,
+        hiddenCount: locHiddenCount,
+      });
+      photoCount += visiblePhotos.length;
+      orderedPhotos.push(...visiblePhotos);
     }
 
-    days.push({
-      dayKey,
-      dayIndex: dayIdx++,
-      photoCount,
-      locations: dayLocations,
-    });
+    if (dayLocations.length > 0) {
+      days.push({
+        dayKey,
+        dayIndex: dayIdx++,
+        photoCount,
+        hiddenCount: dayHiddenCount,
+        locations: dayLocations,
+      });
+    } else {
+      dayIdx++;
+    }
   }
 
   return { days, orderedPhotos };
@@ -187,9 +225,14 @@ export function buildChronologicalGroups(
 export interface RollGroup {
   roll: Roll;
   photos: Photo[];
+  hiddenCount: number;
 }
 
-export function buildRollGroups(manifest: GalleryManifest): {
+export function buildRollGroups(
+  manifest: GalleryManifest,
+  duplicateIds: Set<string>,
+  showDuplicates: boolean,
+): {
   rolls: RollGroup[];
   orderedPhotos: Photo[];
 } {
@@ -204,11 +247,16 @@ export function buildRollGroups(manifest: GalleryManifest): {
   const orderedPhotos: Photo[] = [];
 
   for (const roll of [...manifest.rolls].sort((a, b) => a.number - b.number)) {
-    const photos = [...(byRoll.get(roll.number) ?? [])].sort(
+    const allRollPhotos = [...(byRoll.get(roll.number) ?? [])].sort(
       (a, b) => a.frameNumber - b.frameNumber,
     );
-    rolls.push({ roll, photos });
-    orderedPhotos.push(...photos);
+    const visiblePhotos = showDuplicates
+      ? allRollPhotos
+      : allRollPhotos.filter((p) => !duplicateIds.has(p.id));
+    const hiddenCount = allRollPhotos.length - visiblePhotos.length;
+
+    rolls.push({ roll, photos: visiblePhotos, hiddenCount });
+    orderedPhotos.push(...visiblePhotos);
   }
 
   return { rolls, orderedPhotos };

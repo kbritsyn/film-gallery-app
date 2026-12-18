@@ -6,9 +6,14 @@ import { PhotoGrid } from './PhotoGrid';
 interface ChronologicalViewProps {
   days: DayGroup[];
   onSelectPhoto: (photo: Photo) => void;
+  duplicateIds?: Set<string>;
 }
 
-export function ChronologicalView({ days, onSelectPhoto }: ChronologicalViewProps) {
+export function ChronologicalView({
+  days,
+  onSelectPhoto,
+  duplicateIds,
+}: ChronologicalViewProps) {
   return (
     <div>
       {/* Quick-jump day rail */}
@@ -57,12 +62,17 @@ export function ChronologicalView({ days, onSelectPhoto }: ChronologicalViewProp
                 </div>
                 <span className="font-mono-tech text-xs text-[var(--text-muted)]">
                   {day.photoCount} {day.photoCount === 1 ? 'frame' : 'frames'}
+                  {day.hiddenCount > 0 && (
+                    <span className="ml-1.5 opacity-75">
+                      · {day.hiddenCount} {day.hiddenCount === 1 ? 'dup' : 'dups'} hidden
+                    </span>
+                  )}
                 </span>
               </div>
 
               {/* Location Sub-groups */}
               <div className="space-y-9">
-                {day.locations.map(({ location, photos }) => (
+                {day.locations.map(({ location, photos, hiddenCount }) => (
                   <div key={location.id}>
                     <div className="mb-3 flex items-center justify-between gap-2">
                       <div className="flex items-center gap-2">
@@ -75,12 +85,16 @@ export function ChronologicalView({ days, onSelectPhoto }: ChronologicalViewProp
                       </div>
                       <span className="font-mono-tech text-[11px] text-[var(--text-muted)]">
                         {photos.length}
+                        {hiddenCount > 0 && (
+                          <span className="ml-1.5 opacity-75">· {hiddenCount} hidden</span>
+                        )}
                       </span>
                     </div>
                     <PhotoGrid
                       photos={photos}
                       onSelectPhoto={onSelectPhoto}
                       showFilmStockBadge
+                      duplicateIds={duplicateIds}
                     />
                   </div>
                 ))}

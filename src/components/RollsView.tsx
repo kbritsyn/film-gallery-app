@@ -10,9 +10,10 @@ import { PhotoGrid } from './PhotoGrid';
 interface RollsViewProps {
   rolls: RollGroup[];
   onSelectPhoto: (photo: Photo) => void;
+  duplicateIds?: Set<string>;
 }
 
-export function RollsView({ rolls, onSelectPhoto }: RollsViewProps) {
+export function RollsView({ rolls, onSelectPhoto, duplicateIds }: RollsViewProps) {
   return (
     <div>
       {/* Quick-jump roll strip */}
@@ -39,7 +40,7 @@ export function RollsView({ rolls, onSelectPhoto }: RollsViewProps) {
 
       {/* Roll sections */}
       <div className="space-y-16">
-        {rolls.map(({ roll, photos }) => {
+        {rolls.map(({ roll, photos, hiddenCount }) => {
           const accent = getFilmAccentClasses(roll.filmStock.accent);
           const dateSpan = formatDateSpan(roll.startDate, roll.endDate);
 
@@ -74,11 +75,22 @@ export function RollsView({ rolls, onSelectPhoto }: RollsViewProps) {
                     </>
                   )}
                   <span>·</span>
-                  <span>{roll.frameCount} frames</span>
+                  <span>
+                    {photos.length} {photos.length === 1 ? 'frame' : 'frames'}
+                    {hiddenCount > 0 && (
+                      <span className="ml-1.5 opacity-75">
+                        ({hiddenCount} {hiddenCount === 1 ? 'dup' : 'dups'} hidden)
+                      </span>
+                    )}
+                  </span>
                 </div>
               </div>
 
-              <PhotoGrid photos={photos} onSelectPhoto={onSelectPhoto} />
+              <PhotoGrid
+                photos={photos}
+                onSelectPhoto={onSelectPhoto}
+                duplicateIds={duplicateIds}
+              />
             </section>
           );
         })}
