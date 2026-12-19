@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T09:32:19.976Z",
+  "generatedAt": "2026-12-19T07:44:29.697Z",
   "trips": [
     {
       "id": "japan-2026",
@@ -201,7 +201,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 5140609,
+      "fileSizeBytes": 4967986,
       "filmStock": {
         "name": "Kodak UltraMax 400",
         "brand": "Kodak",
@@ -329,7 +329,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 5726814,
+      "fileSizeBytes": 5510421,
       "filmStock": {
         "name": "Kodak UltraMax 400",
         "brand": "Kodak",
@@ -361,7 +361,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 5458902,
+      "fileSizeBytes": 5269541,
       "filmStock": {
         "name": "Kodak UltraMax 400",
         "brand": "Kodak",
@@ -489,7 +489,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 5163701,
+      "fileSizeBytes": 4988701,
       "filmStock": {
         "name": "Kodak UltraMax 400",
         "brand": "Kodak",
@@ -585,7 +585,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 5103977,
+      "fileSizeBytes": 4942390,
       "filmStock": {
         "name": "Kodak UltraMax 400",
         "brand": "Kodak",
@@ -617,7 +617,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 5082874,
+      "fileSizeBytes": 4926464,
       "filmStock": {
         "name": "Kodak UltraMax 400",
         "brand": "Kodak",
@@ -777,7 +777,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 5611500,
+      "fileSizeBytes": 5416883,
       "filmStock": {
         "name": "Kodak UltraMax 400",
         "brand": "Kodak",
@@ -873,7 +873,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 4943800,
+      "fileSizeBytes": 4790793,
       "filmStock": {
         "name": "Kodak UltraMax 400",
         "brand": "Kodak",
@@ -905,7 +905,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 5664748,
+      "fileSizeBytes": 5472431,
       "filmStock": {
         "name": "Kodak UltraMax 400",
         "brand": "Kodak",
@@ -1033,7 +1033,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 4536258,
+      "fileSizeBytes": 4408779,
       "filmStock": {
         "name": "Kodak UltraMax 400",
         "brand": "Kodak",
@@ -1065,7 +1065,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 4720529,
+      "fileSizeBytes": 4578590,
       "filmStock": {
         "name": "Kodak UltraMax 400",
         "brand": "Kodak",
@@ -1097,7 +1097,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 4507467,
+      "fileSizeBytes": 4375948,
       "filmStock": {
         "name": "Kodak UltraMax 400",
         "brand": "Kodak",
@@ -1129,7 +1129,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 4598219,
+      "fileSizeBytes": 4448110,
       "filmStock": {
         "name": "Kodak UltraMax 400",
         "brand": "Kodak",
@@ -1257,7 +1257,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 5279706,
+      "fileSizeBytes": 5118542,
       "filmStock": {
         "name": "Kodak UltraMax 400",
         "brand": "Kodak",
@@ -1449,7 +1449,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 6723811,
+      "fileSizeBytes": 6480449,
       "filmStock": {
         "name": "Kodak UltraMax 400",
         "brand": "Kodak",
@@ -1513,7 +1513,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 5728460,
+      "fileSizeBytes": 5536569,
       "filmStock": {
         "name": "Kodak UltraMax 400",
         "brand": "Kodak",
@@ -1545,7 +1545,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 3991442,
+      "fileSizeBytes": 3880882,
       "filmStock": {
         "name": "Kodak UltraMax 400",
         "brand": "Kodak",
@@ -1609,7 +1609,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 4813332,
+      "fileSizeBytes": 4659081,
       "filmStock": {
         "name": "Kodak UltraMax 400",
         "brand": "Kodak",
@@ -1641,7 +1641,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 5340784,
+      "fileSizeBytes": 5169178,
       "filmStock": {
         "name": "Kodak UltraMax 400",
         "brand": "Kodak",
@@ -1673,7 +1673,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 5159120,
+      "fileSizeBytes": 4985237,
       "filmStock": {
         "name": "Kodak UltraMax 400",
         "brand": "Kodak",
@@ -1737,7 +1737,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 5815466,
+      "fileSizeBytes": 5609148,
       "filmStock": {
         "name": "Kodak UltraMax 400",
         "brand": "Kodak",
@@ -1769,7 +1769,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 5824700,
+      "fileSizeBytes": 5623068,
       "filmStock": {
         "name": "Kodak UltraMax 400",
         "brand": "Kodak",
@@ -1993,7 +1993,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 5599758,
+      "fileSizeBytes": 5405327,
       "filmStock": {
         "name": "Kodak UltraMax 400",
         "brand": "Kodak",
@@ -2089,7 +2089,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 4941997,
+      "fileSizeBytes": 4795246,
       "filmStock": {
         "name": "Kodak UltraMax 400",
         "brand": "Kodak",
@@ -2121,7 +2121,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 5863573,
+      "fileSizeBytes": 5648210,
       "filmStock": {
         "name": "Kodak UltraMax 400",
         "brand": "Kodak",
@@ -2153,7 +2153,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 5743604,
+      "fileSizeBytes": 5529675,
       "filmStock": {
         "name": "Kodak UltraMax 400",
         "brand": "Kodak",
@@ -2185,7 +2185,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 6248984,
+      "fileSizeBytes": 6010690,
       "filmStock": {
         "name": "Kodak UltraMax 400",
         "brand": "Kodak",
@@ -2249,7 +2249,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 5585863,
+      "fileSizeBytes": 5407094,
       "filmStock": {
         "name": "Kodak UltraMax 400",
         "brand": "Kodak",
@@ -2313,7 +2313,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 6619301,
+      "fileSizeBytes": 6386884,
       "filmStock": {
         "name": "Kodak UltraMax 400",
         "brand": "Kodak",
@@ -2409,7 +2409,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 4651206,
+      "fileSizeBytes": 4540565,
       "filmStock": {
         "name": "Kodak UltraMax 400",
         "brand": "Kodak",
@@ -2441,7 +2441,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 6524539,
+      "fileSizeBytes": 6311107,
       "filmStock": {
         "name": "Kodak UltraMax 400",
         "brand": "Kodak",
@@ -2569,7 +2569,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 5013667,
+      "fileSizeBytes": 4856867,
       "filmStock": {
         "name": "Kodak Gold 200",
         "brand": "Kodak",
@@ -2665,7 +2665,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 5961988,
+      "fileSizeBytes": 5762655,
       "filmStock": {
         "name": "Kodak Gold 200",
         "brand": "Kodak",
@@ -2793,7 +2793,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 4367516,
+      "fileSizeBytes": 4253528,
       "filmStock": {
         "name": "Kodak Gold 200",
         "brand": "Kodak",
@@ -3433,7 +3433,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 5507570,
+      "fileSizeBytes": 5346579,
       "filmStock": {
         "name": "Kodak Gold 200",
         "brand": "Kodak",
@@ -3465,7 +3465,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 5287625,
+      "fileSizeBytes": 5130121,
       "filmStock": {
         "name": "Kodak Gold 200",
         "brand": "Kodak",
@@ -3689,7 +3689,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 4071551,
+      "fileSizeBytes": 3956679,
       "filmStock": {
         "name": "Kodak Gold 200",
         "brand": "Kodak",
@@ -4169,7 +4169,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 5751114,
+      "fileSizeBytes": 5578200,
       "filmStock": {
         "name": "Kodak Gold 200",
         "brand": "Kodak",
@@ -4201,7 +4201,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 5546544,
+      "fileSizeBytes": 5407280,
       "filmStock": {
         "name": "Kodak Gold 200",
         "brand": "Kodak",
@@ -4233,7 +4233,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 6406655,
+      "fileSizeBytes": 6215683,
       "filmStock": {
         "name": "Kodak Gold 200",
         "brand": "Kodak",
@@ -4297,7 +4297,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 5930477,
+      "fileSizeBytes": 5742258,
       "filmStock": {
         "name": "Kodak Gold 200",
         "brand": "Kodak",
@@ -4361,7 +4361,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 4797217,
+      "fileSizeBytes": 4668780,
       "filmStock": {
         "name": "Kodak Gold 200",
         "brand": "Kodak",
@@ -4393,7 +4393,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 4843658,
+      "fileSizeBytes": 4698400,
       "filmStock": {
         "name": "Kodak Gold 200",
         "brand": "Kodak",
@@ -4425,7 +4425,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 4723033,
+      "fileSizeBytes": 4573906,
       "filmStock": {
         "name": "Kodak Gold 200",
         "brand": "Kodak",
@@ -4457,7 +4457,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 4329062,
+      "fileSizeBytes": 4204790,
       "filmStock": {
         "name": "Kodak Gold 200",
         "brand": "Kodak",
@@ -4489,7 +4489,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 5352240,
+      "fileSizeBytes": 5177995,
       "filmStock": {
         "name": "Kodak Gold 200",
         "brand": "Kodak",
@@ -4521,7 +4521,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 5399175,
+      "fileSizeBytes": 5234942,
       "filmStock": {
         "name": "Kodak Gold 200",
         "brand": "Kodak",
@@ -4553,7 +4553,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 4528786,
+      "fileSizeBytes": 4430330,
       "filmStock": {
         "name": "Kodak Gold 200",
         "brand": "Kodak",
@@ -4585,7 +4585,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 5236506,
+      "fileSizeBytes": 5067523,
       "filmStock": {
         "name": "Kodak Gold 200",
         "brand": "Kodak",
@@ -4617,7 +4617,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 5665855,
+      "fileSizeBytes": 5507502,
       "filmStock": {
         "name": "Kodak Gold 200",
         "brand": "Kodak",
@@ -4681,7 +4681,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 4876983,
+      "fileSizeBytes": 4752528,
       "filmStock": {
         "name": "Kodak Gold 200",
         "brand": "Kodak",
@@ -4713,7 +4713,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 4753951,
+      "fileSizeBytes": 4643314,
       "filmStock": {
         "name": "Kodak Gold 200",
         "brand": "Kodak",
@@ -4745,7 +4745,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 4910194,
+      "fileSizeBytes": 4785744,
       "filmStock": {
         "name": "Kodak Gold 200",
         "brand": "Kodak",
@@ -4777,7 +4777,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 4910509,
+      "fileSizeBytes": 4771983,
       "filmStock": {
         "name": "Kodak Gold 200",
         "brand": "Kodak",
@@ -4809,7 +4809,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 5505433,
+      "fileSizeBytes": 5345305,
       "filmStock": {
         "name": "Kodak Gold 200",
         "brand": "Kodak",
@@ -4841,7 +4841,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 4688934,
+      "fileSizeBytes": 4588405,
       "filmStock": {
         "name": "Kodak Gold 200",
         "brand": "Kodak",
@@ -4873,7 +4873,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 5043862,
+      "fileSizeBytes": 4905907,
       "filmStock": {
         "name": "Kodak Gold 200",
         "brand": "Kodak",
@@ -4937,7 +4937,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 4678424,
+      "fileSizeBytes": 4564587,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
@@ -4969,7 +4969,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 6534713,
+      "fileSizeBytes": 6339787,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
@@ -5161,7 +5161,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 7181132,
+      "fileSizeBytes": 6931378,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
@@ -5193,7 +5193,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 6372963,
+      "fileSizeBytes": 6176420,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
@@ -5225,7 +5225,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 6510205,
+      "fileSizeBytes": 6326578,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
@@ -5257,7 +5257,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 7048103,
+      "fileSizeBytes": 6798624,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
@@ -5321,7 +5321,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 5206287,
+      "fileSizeBytes": 5028908,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
@@ -5353,7 +5353,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 5646348,
+      "fileSizeBytes": 5486487,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
@@ -5385,7 +5385,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 4954343,
+      "fileSizeBytes": 4820014,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
@@ -5417,7 +5417,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 3966445,
+      "fileSizeBytes": 3859891,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
@@ -5449,7 +5449,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 4732262,
+      "fileSizeBytes": 4541572,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
@@ -5481,7 +5481,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 5597866,
+      "fileSizeBytes": 5432335,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
@@ -5577,7 +5577,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 6199409,
+      "fileSizeBytes": 6014642,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
@@ -5609,7 +5609,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 5139968,
+      "fileSizeBytes": 4987575,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
@@ -5673,7 +5673,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 4745417,
+      "fileSizeBytes": 4651582,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
@@ -5705,7 +5705,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 3966544,
+      "fileSizeBytes": 3858516,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
@@ -5737,7 +5737,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 6346546,
+      "fileSizeBytes": 6161185,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
@@ -5769,7 +5769,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 5551983,
+      "fileSizeBytes": 5403376,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
@@ -5833,7 +5833,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 6167610,
+      "fileSizeBytes": 5957962,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
@@ -5929,7 +5929,7 @@
       "width": 3047,
       "height": 4358,
       "aspectRatio": 0.6992,
-      "fileSizeBytes": 5369168,
+      "fileSizeBytes": 5197151,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
@@ -6153,7 +6153,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 6187463,
+      "fileSizeBytes": 5960582,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
@@ -6185,7 +6185,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 4983570,
+      "fileSizeBytes": 4842958,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
@@ -6217,7 +6217,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 5131038,
+      "fileSizeBytes": 4984944,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
@@ -6313,7 +6313,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 6278749,
+      "fileSizeBytes": 6075965,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
@@ -6377,7 +6377,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 6092025,
+      "fileSizeBytes": 5886239,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
@@ -6409,7 +6409,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 6055488,
+      "fileSizeBytes": 5856419,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
@@ -6473,7 +6473,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 6363570,
+      "fileSizeBytes": 6145920,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
@@ -6665,7 +6665,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 5054036,
+      "fileSizeBytes": 4889719,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
@@ -6697,7 +6697,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 5051415,
+      "fileSizeBytes": 4846062,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
@@ -6825,7 +6825,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 5705184,
+      "fileSizeBytes": 5493336,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
@@ -6889,7 +6889,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 4636881,
+      "fileSizeBytes": 4523278,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
@@ -6921,7 +6921,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 5015395,
+      "fileSizeBytes": 4879383,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
@@ -7145,7 +7145,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 5793951,
+      "fileSizeBytes": 5776620,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
@@ -7177,7 +7177,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 5358787,
+      "fileSizeBytes": 5355121,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
@@ -7209,7 +7209,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 5834623,
+      "fileSizeBytes": 5630099,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
@@ -7241,7 +7241,7 @@
       "width": 3023,
       "height": 4358,
       "aspectRatio": 0.6937,
-      "fileSizeBytes": 5535473,
+      "fileSizeBytes": 5346652,
       "filmStock": {
         "name": "Fujifilm 400",
         "brand": "Fujifilm",
